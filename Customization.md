@@ -35,10 +35,10 @@ The default behavior is to add assets only to MODX pages (not to Symlinks, Stati
 
 For example, if you want the Assets tab to appear on Weblink pages, you could add "modWebLink" to the JSON array:
 
-    `["modWebLink","modDocument"]`
+    ["modWebLink","modDocument"]
 
 If you have created your own [Custom Resource Classes](http://rtfm.modx.com/revolution/2.x/developing-in-modx/advanced-development/custom-resource-classes) (CRCs), then you can list their class_key identifier in the same way:
 
-    `["modDocument","myCRC"]`
+    ["modDocument","myCRC"]
 
 
