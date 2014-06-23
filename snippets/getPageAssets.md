@@ -49,18 +49,6 @@ Most of the placeholders here should include "Asset." as a prefix.
 * `[[+Asset.height]]`
 * `[[+Asset.alt]]`
 
- * Available Placeholders
- * ---------------------------------------
- * e.g. to format the original image: 
- *      <img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" />
- * or the standard Thumbnail:
- *      <img src="[[+Asset.thumbnail_url]]" width="[[+Asset.thumbnail_width]]" height="[[+Asset.thumbnail_height]]" alt="[[+Asset.alt]]" />
- *
- * If needed, include the System Settings (double ++) :
- *      [[++assman.thumbnail_width]]
- *      [[++assman.thumbnail_height]]
- * e.g. <img src="[[+Asset.thumbnail_url]]" width="[[++assman.thumbnail_width]]" height="[[++assman.thumbnail_width]]" alt="[[+Asset.alt]]"/>
-
 
 ## Changing the Output Size
 
@@ -68,14 +56,3 @@ The getPageAssets Snippet does not force changes to image sizes directly, instea
 
     [[getPageAssets? &innerTpl=`<li><img src="[[+asset_id:resize=`300x500`]]" width="300" height="500" alt="[[+Asset.alt]]" /></li>`]]
 
- * If using the "resize" output filter, you MUST call the snippet cached! Otherwise the "resize" filter attempts to operate on the placeholder
- * before it's set!
- *
- * No results: use a MODX output filter:
- *
- *  
- 
- * 
- * 
- *
- *
