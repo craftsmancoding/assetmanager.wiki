@@ -35,7 +35,7 @@ The **outerTpl** should use the `[[+content]]` placeholder to indicate where the
 
 Instead of using yet-another-MODX chunk to display a message when no assets are found, you should instead use a MODX "empty" filter to accomplish this:
 
- [[getPageAssets:empty=`No images found`? &innerTpl=`myAssetChunk`]]
+    [[getPageAssets:empty=`No images found`? &innerTpl=`myAssetChunk`]]
 
 
 ## Placeholders
