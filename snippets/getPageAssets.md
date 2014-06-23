@@ -4,7 +4,7 @@ This snippet returns a list of images or other assets for the given page (defaul
 
 ## Parameters
 
-The **getPageAssets* Snippet accepts the following arguments:
+The **getPageAssets** Snippet accepts the following arguments:
 
 * `&page_id` (integer) Page id of the page whose assets/images you want to see. Defaults to the current page.
 * `&outerTpl` (string) formats the Outer Wrapper of List (Optional). This can be an inline formatting string or the name of a MODX Chunk.
@@ -17,7 +17,9 @@ The **getPageAssets* Snippet accepts the following arguments:
 
 The innerTpl and outerTpl arguments can accept in-line formatting strings or the names of MODX Chunks.
 
-    [[getAssets? &innerTpl=`<img src="[[+asset_id:resize=`300x500`]]" width="300" height="500" alt="[[+Asset.alt]]" />`]]
+    [[getAssets? 
+        &innerTpl=`<img src="[[+asset_id:resize=`300x500`]]" width="300" height="500" alt="[[+Asset.alt]]" />`
+    ]]
 
 
 The **outerTpl** should use the `[[+content]]` placeholder to indicate where the sum of the innerTpl's will be placed.
