@@ -2,6 +2,9 @@
 
 Once you have installed the Asset Manager (see [[Installation]]), you can start using it immediately.  Just create or edit a standard MODX page and you should see the "Assets" tab.
 
+---------------------
+
+# In the Manager 
 
 ## Uploading Assets
 
@@ -24,3 +27,9 @@ To delete an asset, drag its thumbnail to the trash icon on the "Assets" tab.  Y
 **Remove from Page**: this will remove the asset from the current page.  This option will preserve the original file and other pages will not be affected.
 
 **Delete**: This will delete the file from the filesystem and delete the corresponding record(s) from the database.  Be careful: if you have used an asset on more than one page, then deleting the asset will remove it from _all_ pages.
+
+
+----------------------
+# In Your Templates
+
+Once you have uploaded assets to your pages, you will quickly want to see the fruits of your labor on the front-end.  You will need to use Snippets to display the assets.  See the Snippets section in the menu at the right.
