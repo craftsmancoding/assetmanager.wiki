@@ -1,6 +1,6 @@
 # Asset
 
-Returns a single asset
+Returns HTML representing a single asset, usually an image tag or a download link.
 
 
 ## Parameters
@@ -22,8 +22,31 @@ Note the following behavior when specifying the desired size:
 
 # Examples
 
+## Image Tag
+
     [[Asset? &asset_id=`123` 
         &tpl=`<img src="[[+url]]"/>` 
         &height=`100` 
         &width=`100` 
+    ]]
+
+## Download Link
+
+
+    [[Asset? &asset_id=`123` 
+        &tpl=`<a href="[[+url]]"/>Download</a>` 
+    ]]
+
+## Moxycart Examples
+
+If you are using this with [Moxycart](https://github.com/craftsmancoding/moxycart), then you will often be passing in the asset_id as a parameter, e.g. for your primary image (at its original dimensions):
+
+    [[Asset? &asset_id=`[[+asset_id]]` 
+        &tpl=`<img src="[[+url]]"/>`  
+    ]]
+    
+Or as a custom image field:
+
+    [[Asset? &asset_id=`[[+my_custom_image_field]]` 
+        &tpl=`<img src="[[+url]]"/>`  
     ]]

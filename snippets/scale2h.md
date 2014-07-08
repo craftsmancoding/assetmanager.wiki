@@ -1,6 +1,6 @@
 # scale2h
 
-The "scale2h" Snippet is an output filter that operates on an asset ID.  It scales the asset to a desired height and calculates the width to preserve the aspect ratio of the original image.
+The "scale2h" Snippet is an output filter that operates on an asset ID and returns a URL to the image of the desired dimensions.  It scales the asset to a desired height and calculates the width to preserve the aspect ratio of the original image.  This request will trigger the desired image size to be generated if it does not exist already.
 
 ## Arguments
 
@@ -12,7 +12,7 @@ Specify the desired height as an integer (in pixels).
 Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Snippet, so the following might be used inside a formatting Chunk where "asset_id" was available as a placeholder:
 
 
-    [[getAssets? 
+    [[getPageAssets? 
         &innerTpl=`<img src="[[+asset_id:scale2h=`300`]]" width="[[+asset_id.width]]" height="300" />`
     ]]
 

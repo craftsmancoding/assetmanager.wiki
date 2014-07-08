@@ -9,10 +9,18 @@ Asset Manager implements the [http://www.dropzonejs.com/](Dropzone.js) library t
 
 Once you have dropped the files (or selected them), upload begins.  Once completed, the asset's thumbnail will appear.  You can click any thumbnail to view or edit the asset's details.
 
+## Editing Assets
+
+You can click on any asset thumbnail on the Assets tab to edit it.  This will cause a modal window to open up where you can change an asset's title and alternate description.  The "Group" field is used to group assets on a page.  See the [[getPageAssets]] Snippet.
+
 ## Reordering Assets
 
-To change the order of the assets, drag and drop them into the desired order and save the page.
+To change the order of the assets, drag and drop them into the desired order and then save the page.  Remember: some edits are only saved when you save the *page*.  Other edits are saved when you save the modal window.
 
 ## Deleting Assets
 
-To delete an asset, drag its thumbnail to the trash icon on the "Assets" tab.  You will be prompted to confirm the deletion.  This will delete the file from the filesystem and delete the corresponding record(s) from the database.
+To delete an asset, drag its thumbnail to the trash icon on the "Assets" tab.  You will be prompted to confirm the deletion.  
+
+**Remove from Page**: this will remove the asset from the current page.  This option will preserve the original file and other pages will not be affected.
+
+**Delete**: This will delete the file from the filesystem and delete the corresponding record(s) from the database.  Be careful: if you have used an asset on more than one page, then deleting the asset will remove it from _all_ pages.
