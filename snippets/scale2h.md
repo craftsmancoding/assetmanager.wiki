@@ -20,6 +20,10 @@ Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Sni
 The calculated width is available as a placeholder: `[[+asset_id.width]]`
 
 
-Although a bit wonky looking, it is possible to call the scale2h Snippet stand-alone and not as an output filter.  This is useful if you wanted to display a single asset at a desired size.  In the example below, asset ID 123 will be resized to a height of 400.
+Although unconventional, it is possible to call the scale2h Snippet as a stand-alone Snippet and not as an output filter.  This is useful if you wanted to display a single asset at a desired size.  In the example below, asset ID 123 will be resized to a height of 400.
 
     <img src="[[scale2h? &input=`123` &options=`400`]]" width="[[+asset_id.width]]" height="400" />
+    
+Note that this usage would be equivalent to using the [[Asset]] Snippet:
+
+    [[Asset? &asset_id=`123` &height=`400` &tpl=`<img src="[[+url]]" width="[[+asset_id.width]]" height="400" />`]]
