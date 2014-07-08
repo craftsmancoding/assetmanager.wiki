@@ -26,4 +26,8 @@ Although unconventional, it is possible to call the scale2h Snippet as a stand-a
     
 Note that this usage would be equivalent to using the [[Asset]] Snippet:
 
-    [[Asset? &asset_id=`123` &height=`400` &tpl=`<img src="[[+url]]" width="[[+asset_id.width]]" height="400" />`]]
+    [[Asset? 
+        &asset_id=`123`
+        &height=`400` 
+        &tpl=`<img src="[[+url]]" width="[[+asset_id.width]]" height="400" />`
+    ]]

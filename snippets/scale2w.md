@@ -26,4 +26,8 @@ Although unconventional, it is possible to call the scale2w Snippet as a stand-a
     
 Note that this usage would be equivalent to using the [[Asset]] Snippet:
 
-    [[Asset? &asset_id=`123` &width=`600` &tpl=`<img src="[[+url]]" width="600" height="[[+asset_id.height]]"`]]    
+    [[Asset? 
+        &asset_id=`123` 
+        &width=`600` 
+        &tpl=`<img src="[[+url]]" width="600" height="[[+asset_id.height]]"`
+    ]]    
