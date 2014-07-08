@@ -10,7 +10,7 @@ The **Asset** Snippet accepts the following arguments:
 * `&asset_id` (integer) Unique asset id of the asset you would like to display.
 * `&width` (integer) in pixels (optional)
 * `&height` (integer) in pixels (optional)
-* `&tpl` (string) either a MODX chunk or a formatting string
+* `&tpl` (string) either a MODX chunk or a formatting string.  Default value is `<img src="[[+url]]" width="[[+width]]" height="[[+height]]" alt="[[+alt]]" />`
 
 Note the following behavior when specifying the desired size:
 
@@ -24,11 +24,21 @@ Note the following behavior when specifying the desired size:
 
 ## Image Tag
 
+If you supply `&height` and `&width`, you will force a resized image thumbnail to be generated.
+
     [[Asset? &asset_id=`123` 
         &tpl=`<img src="[[+url]]"/>` 
         &height=`100` 
         &width=`100` 
     ]]
+
+### Full Sized Image
+
+If you need to get the asset's original size, then omit the height and width.
+
+    [[Asset? &asset_id=`123`]]
+
+
 
 ## Download Link
 
