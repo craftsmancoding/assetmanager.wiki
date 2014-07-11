@@ -9,10 +9,15 @@ The **getPageAssets** Snippet accepts the following arguments:
 * `&page_id` (integer) Page id of the page whose assets/images you want to see. Defaults to the current page.
 * `&outerTpl` (string) formats the Outer Wrapper of List (Optional). This can be an inline formatting string or the name of a MODX Chunk.
 * `&innerTpl` (string) formats the Inner Item of List. This can be an inline formatting string or the name of a MODX Chunk.
+* `&firstTpl` (string) formats the first item of List. This can be an inline formatting string or the name of a MODX Chunk.
+* `&lastTpl` (string) formats the last Item of List. This can be an inline formatting string or the name of a MODX Chunk.
+* `&onOne` (string) name of chunk (innerTpl, firstTpl, lastTpl) to use when there is only 1 result (this is rare).
 * `&is_active` (boolean) Get all active records only. Default: 1.  
 * `&is_image` (boolean) if true, return only images, if false, only other assets. If not set, we get everything. Default will return *all* assets.
 * `&group` (string) if supplied, this will filter results to those in the specified group.
 * `&limit` (integer) Limit the records to be shown (if set to 0, all records will be pulled)
+* `&sort` (string) which column we should sort the results by (usually requires a "Product." prefix).  Default: `Product.seq` -- this will return the assets in the same order you arranged them in the manager.  You can specify a random sort order using `RAND()`
+* `&dir` (string) which direction should the results be sorted?  `ASC` or `DESC`.  Optional.
 
 ## Examples
 
@@ -28,6 +33,13 @@ The **outerTpl** should use the `[[+content]]` placeholder to indicate where the
     [[getPageAssets? 
         &innerTpl=`<img src="[[+asset_id:scale2w=`600`]]" width="600" height="[[+asset_id.height]]" alt="[[+Asset.alt]]" />`
         &outerTpl=`<div class="myclass">[[+content]]</div>`
+    ]]
+
+For more customizations, you can specify either the `&firstTpl` or `&lastTpl`, or both.
+
+    [[getPageAssets? 
+        &firstTpl=`<img src="[[+asset_id:scale2w=`600`]]" width="600" height="[[+asset_id.height]]" alt="[[+Asset.alt]]" class="first"/>`
+        &innerTpl=`<img src="[[+asset_id:scale2w=`600`]]" width="600" height="[[+asset_id.height]]" alt="[[+Asset.alt]]" />`
     ]]
 
 
