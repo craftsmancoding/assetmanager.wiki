@@ -5,7 +5,7 @@ Once you have installed the Asset Manager (see [[Installation]]), you can start 
 
 ## Uploading Assets
 
-Asset Manager implements the [http://www.dropzonejs.com/](Dropzone.js) library to allow for a streamlined drag-and-drop interface for adding images and files to your pages.  Drag and drop a file from your computer onto the dropzone labeled "Drop files here", or click the "Select Files" button to launch the traditional file-selection dialog box.
+Asset Manager implements the [Dropzone.js](http://www.dropzonejs.com/) library to allow for a streamlined drag-and-drop interface for adding images and files to your pages.  Drag and drop a file from your computer onto the dropzone labeled "Drop files here", or click the "Select Files" button to launch the traditional file-selection dialog box.
 
 Once you have dropped the files (or selected them), upload begins.  Once completed, the asset's thumbnail will appear.  You can click any thumbnail to view or edit the asset's details.
 
