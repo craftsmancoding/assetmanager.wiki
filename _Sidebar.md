@@ -6,6 +6,7 @@
 
 # Snippets
 
+* [[Asset]]
 * [[getPageAssets]]
 * [[resize]]
 * [[scale2h]]
