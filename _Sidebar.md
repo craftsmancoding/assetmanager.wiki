@@ -3,6 +3,7 @@
 * [[Installation]]
 * [Getting Started](GettingStarted)
 * [[Customization]]
+* [[Settings]]
 
 # Snippets
 

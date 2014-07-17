@@ -4,7 +4,12 @@ The Asset Manager includes several System Settings that affect its behavior.
 
 ## Thumbnail Size
 
-In the front-end, the dimensions of images is controlled via the output filters, but the size of the thumbnails shown in the manager interface is controlled by the the `assman.thumbnail_width` and `assman.thumbnail_height` System Settings.  Inside the MODX manager, click on "System --> System Settings" and search for the `assman.thumbnail_width` and `assman.thumbnail_height` Settings and adjust them to your preference.
+In the front-end, the dimensions of images is controlled via the output filters, but the size of the thumbnails shown in the manager interface is controlled by the the System Settings:
+
+* `assman.thumbnail_width` 
+* `assman.thumbnail_height` 
+
+Inside the MODX manager, click on "System --> System Settings" and search for the `assman.thumbnail_width` and `assman.thumbnail_height` Settings and adjust them to your preference.
 
 Please note that in theory, the Asset Manager will always store the original assets in their full dimensions, but your server (and the MODX manager) may enforce restrictions on the maximum upload size, and your users will not appreciate having to download massively large files, so it's recommended that you groom your uploads a bit and only upload the largest/highest-quality that you actually need.  All thumbnails and resized versions of the original are *calculated* and cached: the original is not modified unless you specifically request that.
 
