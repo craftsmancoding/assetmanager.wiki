@@ -10,11 +10,28 @@ Be careful: the resize filter can distort the aspect ratio of your image!  Use t
 
 ## Example
 
-Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Snippet, so the following might be used inside a formatting Chunk where "asset_id" was available as a placeholder:
+Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Snippet.
 
+WARNING: use of an output filter inside a "formatting string" does not work!
 
     [[getPageAssets? 
-        &innerTpl=`<img src="[[+asset_id:resize=`500x300`]]" width="500" height="300" />`
+        &innerTpl=`<img src="[[+asset_id:resize=`500x300`]]" 
+         width="500" 
+         height="300" 
+         alt="Whoops, this does not work!"/>`
+    ]]
+
+Instead, use a traditional MODX Chunk, e.g. **myInnerTpl**:
+
+    <img src="[[+asset_id:resize=`500x300`]]" 
+         width="500" 
+         height="300" 
+    />
+
+And then reference the Snippet normally
+
+    [[getPageAssets? 
+        &innerTpl=`myInnerTpl`
     ]]
 
 

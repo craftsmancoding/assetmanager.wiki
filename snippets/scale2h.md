@@ -9,11 +9,29 @@ Specify the desired height as an integer (in pixels).
 
 ## Example
 
-Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Snippet, so the following might be used inside a formatting Chunk where "asset_id" was available as a placeholder:
+Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Snippet.
 
+
+WARNING: use of an output filter inside a "formatting string" does not work!
 
     [[getPageAssets? 
-        &innerTpl=`<img src="[[+asset_id:scale2h=`300`]]" width="[[+asset_id.width]]" height="300" />`
+        &innerTpl=`<img src="[[+asset_id:scale2h=`500`]]" 
+         width="[[+asset_id.width]]" 
+         height="500" 
+         alt="Whoops, this does not work!"/>`
+    ]]
+
+Instead, if you need to use an output filter, create a traditional MODX chunk, e.g. **myInnerTpl**:
+
+    <img src="[[+asset_id:scale2h=`500`]]" 
+         width="[[+asset_id.width]]" 
+         height="500" />
+         
+Then reference the Chunk by name:
+    
+
+    [[getPageAssets? 
+        &innerTpl=`myInnerTpl`
     ]]
 
 
