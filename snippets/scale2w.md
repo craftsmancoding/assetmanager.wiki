@@ -39,12 +39,13 @@ The calculated width is available as a placeholder: `[[+asset_id.width]]`
 
 Although unconventional, it is possible to call the scale2w Snippet as a stand-alone Snippet and not as an output filter.  This is useful if you wanted to display a single asset at a desired size.  In the example below, asset ID 123 will be resized to a width of 600.
 
-    <img src="[[scale2w? &input=`123` &options=`600`]]" width="600" height="[[+asset_id.height]]" />
+    <img src="[[scale2w? &input=`123` &options=`600`]]" 
+        width="600" height="[[+asset_id.height]]" />
     
 Note that this usage would be equivalent to using the [[Asset]] Snippet:
 
     [[Asset? 
         &asset_id=`123` 
         &width=`600` 
-        &tpl=`<img src="[[+url]]" width="600" height="[[+asset_id.height]]"`
+        &tpl=`<img src="[[+url]]" width="600" height="[[+asset_id.height]]" />`
     ]]    
