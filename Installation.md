@@ -1,8 +1,11 @@
 # Installation
 
-Install this package via the MODX package manager.
-(If you are reading this prior to the public release, then please install the package via the Advanced Installation).
+Install this package via the MODX package manager.  (If you are reading this prior to the public release, then please install the package via the Advanced Installation).
 
+## Requirements
+
+* MODX 2.3 or greater
+* PHP 5.3.0 or greater
 
 
 ## Advanced Installation (Developers Only)
