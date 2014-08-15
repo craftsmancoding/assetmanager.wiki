@@ -16,7 +16,7 @@ The **getPageAssets** Snippet accepts the following arguments:
 * `&is_image` (boolean) if true, return only images, if false, only other assets. If not set, we get everything. Default will return *all* assets.
 * `&group` (string) if supplied, this will filter results to those in the specified group.
 * `&limit` (integer) Limit the records to be shown (if set to 0, all records will be pulled)
-* `&sort` (string) which column we should sort the results by (usually requires a "Product." prefix).  Default: `Product.seq` -- this will return the assets in the same order you arranged them in the manager.  You can specify a random sort order using `RAND()`
+* `&sort` (string) which column we should sort the results by (usually requires a "Product." prefix).  Default: `PageAsset.seq` -- this will return the assets in the same order you arranged them in the manager.  You can specify a random sort order using `RAND()`
 * `&dir` (string) which direction should the results be sorted?  `ASC` or `DESC`.  Optional.
 
 ## Examples
@@ -118,4 +118,3 @@ Called by :
     [[getPageAssets? 
         &innerTpl=`myInnerTpl`
     ]]
-
