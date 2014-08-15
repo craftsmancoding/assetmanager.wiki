@@ -14,6 +14,7 @@ Normally, the asset_id parameter would be supplied via the [[getPageAssets]] Sni
 
 WARNING: use of an output filter inside a "formatting string" does not work!
 
+    This won't work, unfortunately:
     [[getPageAssets? 
         &innerTpl=`<img src="[[+asset_id:scale2w=`600`]]" 
          width="600" 
@@ -29,7 +30,6 @@ Instead, if you need to use an output filter, create a traditional MODX chunk, e
          
 Then reference the Chunk by name:
     
-
     [[getPageAssets? 
         &innerTpl=`myInnerTpl`
     ]]
