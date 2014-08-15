@@ -1,6 +1,6 @@
 # getPageAssets
 
-This snippet returns a list of images or other assets for the given page (defaults to the current page).
+This snippet iterates over any assets assigned to the given page (defaults to the current page).  It is similar to getResources, except instead of getting resources, it is retrieving assets; the filter parameters therefore apply to the asset parameters and not to page properties.
 
 ## Parameters
 
