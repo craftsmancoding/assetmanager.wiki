@@ -1,13 +1,13 @@
 # Asset
 
-Returns HTML representing a single asset, usually an image tag or a download link.
+Fetches an asset by its id and formats its properties as HTML, usually an image tag or a download link.  Think of this Snippet as the solution to _"I need an image tag and/or download link of asset X"_.
 
 
 ## Parameters
 
 The **Asset** Snippet accepts the following arguments:
 
-* `&asset_id` (integer) Unique asset id of the asset you would like to display.
+* `&asset_id` (integer) Unique asset id of the asset you would like to display. **(required)**
 * `&width` (integer) in pixels (optional)
 * `&height` (integer) in pixels (optional)
 * `&tpl` (string) either a MODX chunk or a formatting string.  Default value is `<img src="[[+url]]" width="[[+width]]" height="[[+height]]" alt="[[+alt]]" />`
