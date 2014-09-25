@@ -28,6 +28,7 @@ using MIGX), but the user interface and backend data model is cleaner.
 
 There are a few limitations and bugs that you should know about:
 
-- Image cropping and resizing is not yet supported.
+- Image cropping of the original image is not supported.
+- Resizing of the original image is not supported.  You can, however, use the included output filters to generate images of desired sizes.
 - Uploading multiple images at once is can cause some errors (this is because we have not yet tested the supporting javascript against parallel processes)
 - Searches across the entire asset library are not yet possible in the GUI
