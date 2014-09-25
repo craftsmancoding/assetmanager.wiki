@@ -1,6 +1,6 @@
 # scale2w
 
-The "scale2w" Snippet is an output filter that operates on an asset ID and returns a URL to the image of the desired size.  It scales the asset to a desired width and calculates the height to preserve the aspect ratio of the original image.  This request will trigger the desired image size to be generated if it does not exist already.
+Scale to Width. The "scale2w" Snippet is an output filter that operates on an asset ID and returns a URL to the image of the desired size.  It scales the asset to a desired width and calculates the height to preserve the aspect ratio of the original image.  This request will trigger the desired image size to be generated if it does not exist already.
 
 ## Arguments
 
