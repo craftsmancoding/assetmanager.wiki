@@ -17,7 +17,7 @@ Note the following behavior when specifying the desired size:
 * If no &height or &width arguments are passed, then the *full size* of the original asset will be returned.
 * If the snippet call sets a &width but no &height, then the result will be scaled to the desired width.
 * If the snippet call sets a &height but no &width, then the result will be scaled to the desired height.
-* If both &height and &width are set, scale to the desired dimensions. **This does may distort the image!**
+* If both &height and &width are set, scale to the desired dimensions. **This may distort the image:** it's up to you to preserve the aspect ratio.
 
 
 # Examples
