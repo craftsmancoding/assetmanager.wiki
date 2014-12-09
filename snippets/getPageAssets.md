@@ -6,7 +6,7 @@ This snippet iterates over any assets assigned to the given page (defaults to th
 
 The **getPageAssets** Snippet accepts the following arguments:
 
-* `&innerTpl` (string) formats the Inner Item of List. This can be an inline formatting string or the name of a MODX Chunk (Warning: output filters may require use of a real chunk instead of a formatting chunk). **(required)**
+* `&innerTpl` (string) formats the Inner Item of List. This can be an inline formatting string or the name of a MODX Chunk (Warning: output filters may require use of a real chunk instead of a formatting chunk). If omitted, the following default value will be used: `<li><img src="[[+Asset.url]]" width="[[+Asset.width]]" height="[[+Asset.height]]" alt="[[+Asset.alt]]" /></li>`
 * `&page_id` (integer) Page id of the page whose assets/images you want to see. Defaults to the current page.
 * `&outerTpl` (string) formats the Outer Wrapper of List (Optional). This can be an inline formatting string or the name of a MODX Chunk.
 * `&firstTpl` (string) formats the first item of List. This can be an inline formatting string or the name of a MODX Chunk (Warning: output filters may require use of a real chunk instead of a formatting chunk).
