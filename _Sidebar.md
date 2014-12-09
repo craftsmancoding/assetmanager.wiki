@@ -12,3 +12,4 @@
 * [[resize]]
 * [[scale2h]]
 * [[scale2w]]
+* [[FAQ]]
