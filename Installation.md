@@ -6,6 +6,7 @@ Install this package via the MODX package manager.  (If you are reading this pri
 
 * MODX 2.3 or greater
 * PHP 5.3.0 or greater
+* GD Library ([test if GD is installed](http://www.zoopable.com/check-php-gd-library-installed-or-not/))
 
 
 ## Advanced Installation (Developers Only)
