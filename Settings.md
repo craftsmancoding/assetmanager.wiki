@@ -32,7 +32,7 @@ String. Set this value and then set `assman.url_override` to true if you want to
 
 JSON array.  Include an array of MODX resource classes where you want the Asset Manager tab to be visible. Default: `["modDocument"]`
 
-##assman.thumbnail_width
+## assman.thumbnail_width
 
 Integer.  Width of thumbnails (in pixels) generated inside the MODX manager on Asset Manager pages. Default: 240
 
@@ -47,3 +47,7 @@ Boolean.  If true, Asset Manager will automatically detect content types of uplo
 ## assman.groups
 
 JSON array.  Defines groups used to organize assets on a page.  This feature was conceived as a site-wide type of organization (e.g. where your templates had specific areas for specific groups of assets).  The group assignment is at the page-level: you can assign an asset to one group on one page and to a different group on another page.
+
+## assman.skip_templates
+
+Comma-separated array of template IDs.  If you don't want the Asset Manager to be used for specific templates, list them here.
